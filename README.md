@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 # ⚡ Nexus Olympiad Management
@@ -28,7 +28,7 @@
 
 ## 🏗 System Architecture
 
-```text
+
 ┌───────────────────────────┐       Signed JSON Envelope        ┌──────────────────────────────────┐
 │   Nexus Web Application   │ ────────────────────────────────▶ │         n8n Webhook Node         │
 │  (React / TS / Tailwind)  │   POST /<WEBHOOK_PATH>            │       (Switch Event Router)      │
@@ -43,9 +43,6 @@
               │                                      │                                                       │
               └────────── Sync / Dossier ────────────┴─────────────────── Writes ai_evaluation ──────────────┘
 
-```
-
----
 
 ## ✨ Key Features
 
